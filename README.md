@@ -114,14 +114,6 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ΔVo – change in output voltage; Δx – corresponding change in core displacement.
 
-## MODEL GRAPH
-
-### Displacement vs output voltage (positive and negative directions)
-
-<img width="380" height="395" alt="Displacement vs output voltage (positive and negative directions) 1" src="https://github.com/user-attachments/assets/92bb0790-4647-4585-baac-9eb775249a5d" />
-
-<img width="365" height="327" alt="Displacement vs output voltage (positive and negative directions) 2" src="https://github.com/user-attachments/assets/f454b91b-3ec7-4c15-81aa-c75924f69ba6" />
-
 **Figure 4:** LVDT characteristics
 
 ## RESULT
