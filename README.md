@@ -44,12 +44,6 @@ In practice, a small residual voltage is observed at the null position due to ca
 3. The core displacement should not exceed the maximum range of the LVDT.
 4. Always start each set of readings from the null position.
 
-## CIRCUIT DIAGRAM
-
-<img width="307" height="302" alt="CIRCUIT DIAGRAM EXP6" src="https://github.com/user-attachments/assets/0899749a-3b22-4936-b036-4fb407f756b7" />
-
-**Figure 1:** LVDT – construction and circuit diagram
-
 ## SIMULATION USING VIRTUAL LAB
 
 Paste screenshots from the Virtual Lab showing the input voltage and frequency setting, the core position and the output voltage.
